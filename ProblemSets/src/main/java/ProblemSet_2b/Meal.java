@@ -2,15 +2,22 @@ package ProblemSet_2b;
 
 public class Meal {
 
-	private Food mealOne;
-	private Food mealTwo;
+	private Food mainCourse;
+	private Food dessert;
 	
-	public Meal(Food mealOne, Food mealTwo) {
-		this.mealOne = mealOne;
-		this.mealTwo = mealTwo;
+	public Meal(Food mainCourse, Food dessert) {
+		this.mainCourse = mainCourse;
+		this.dessert = dessert;
 	}
 	
 	public double calculateTotalSugarLevel() {
-		return mealOne.getAmountOfSugar() + mealTwo.getAmountOfSugar();
+		return mainCourse.getAmountOfSugar() + dessert.getAmountOfSugar();
 	}
+
+	@Override
+	public String toString() {
+		return "Meal [mainCourse = " + this.mainCourse.getName() + ", dessert = " + this.dessert.getName() + "]";
+	}
+	
+	
 }
