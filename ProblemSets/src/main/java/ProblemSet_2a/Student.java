@@ -24,7 +24,7 @@ public class Student {
 	}
 	
 	public String getFullname() {
-		return firstName + lastName;
+		return firstName + " " + lastName;
 	}
 	
 	public void setForename(String newName) {
