@@ -4,6 +4,7 @@ public class Module {
 	private Assessment assessment1;
 	private Assessment assessment2;
 	private Assessment assessment3;
+	private static String name = "COM1027";
 	
 	public Module(Assessment assessment1, Assessment assessment2, Assessment assessment3) {
 		this.assessment1 = assessment1;
@@ -11,10 +12,16 @@ public class Module {
 		this.assessment3 = assessment3;
 	}
 	
+	
+	
 	public double calculateAverage() {
-		double total = assessment1.getMark() + assessment2.getMark() + assessment3.getMark();
+		double total = (assessment1.getMark() * 0.2) + (assessment2.getMark() * 0.2 )+ (assessment3.getMark() * 0.6);
 		return total;
 		
+	}
+	
+	public String toString() {
+		return name + " (" + calculateAverage() + "%)";
 	}
 	
 
