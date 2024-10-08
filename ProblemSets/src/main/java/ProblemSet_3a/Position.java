@@ -1,7 +1,7 @@
-package Problem_3a;
+package ProblemSet_3a;
 
 public class Position {
-	private String roleName;
+private String roleName;
 	
 	public Position () {
 		roleName = "";
@@ -9,5 +9,9 @@ public class Position {
 	
 	public void setRoleName(String roleName) {
 		this.roleName = roleName;
+	}
+	
+	public String getRoleName() {
+		return roleName;
 	}
 }
