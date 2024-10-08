@@ -12,9 +12,12 @@ public class Module {
 	}
 	
 	public double calculateAverage() {
-		double total = this.assessment1.getMark() + this.assessment2.getMark() + this.assessment3.getMark();
-		return total / 3;
+		double total = assessment1.getMark() + assessment2.getMark() + assessment3.getMark();
+		return total;
+		
 	}
+	
+
 	
 	
 }
