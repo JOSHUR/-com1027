@@ -36,9 +36,9 @@ public class AnnualSalary {
 		}
 		else {
 			tax = (basicRate - PERSONAL_ALLOWANCE) * 0.2;
-			tax += (taxableSalary - (basicRate- PERSONAL_ALLOWANCE)) * 0.4;
+			tax += (higherRate - basicRate) * 0.4;
 			tax += (taxableSalary - (higherRate - PERSONAL_ALLOWANCE)) * 0.45;
-			tax = tax - 0.4;
+			
 		}
 		return tax;
 	}
