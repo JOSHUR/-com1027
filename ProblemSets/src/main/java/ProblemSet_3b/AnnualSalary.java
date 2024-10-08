@@ -3,6 +3,9 @@ package ProblemSet_3b;
 public class AnnualSalary {
 	private double salary;
 	private final double PERSONAL_ALLOWANCE = 12570.0;
+	private final double basicRate = 50270.0;
+	private final double higherRate = 125140.0;
+	private double tax;
 	
 	//constructor 
 	public AnnualSalary() {
@@ -18,43 +21,25 @@ public class AnnualSalary {
 	}
 	
 	public double calculateTax() {
-		double aDifference, Atax, hDifference, Htax, bDifference, Btax, buffer;
-		
-		if(salary >125140.0) {
-			//calculate tax for 45%
-			 aDifference = salary - 125140.0;
-		     Atax = aDifference * 0.45;
-		     buffer = salary - aDifference;
-		     
-		     hDifference = buffer - 50271.0;
-		     Htax = hDifference * 0.4;
-		     buffer = buffer - 50271.0;
-		     
-		     bDifference = buffer - PERSONAL_ALLOWANCE;
-		     Btax = bDifference * 0.2;
-		     return Atax + Htax + Btax;
-		     
-		}
-		else if (salary > 50271.0) {
-			//calculate tax for 40%
-			 hDifference = salary - 50271.0;
-		     Htax = hDifference * 0.4;
-		     buffer = salary - 50271.0;
-		     
-		     bDifference = buffer - PERSONAL_ALLOWANCE;
-		     Btax = bDifference * 0.2;
-		     return Htax + Btax;
-		}
-		else if (salary > PERSONAL_ALLOWANCE) {
-			// calculate tax for 20%
-			 bDifference = salary - PERSONAL_ALLOWANCE;
-			 Btax = bDifference * 0.2;
-			 return Btax;
-		}
-		else {
-			// no tax 
+		if (salary <= PERSONAL_ALLOWANCE) {
 			return 0.0;
 		}
+		double taxableSalary = salary - PERSONAL_ALLOWANCE;
 		
+		if (taxableSalary <= basicRate - PERSONAL_ALLOWANCE) {
+		    tax = taxableSalary * 0.2;
+			return tax;
+		}
+		else if(taxableSalary <= higherRate - PERSONAL_ALLOWANCE) {
+			tax = (basicRate - PERSONAL_ALLOWANCE) * 0.2;
+			tax += (taxableSalary - (basicRate - PERSONAL_ALLOWANCE)) * 0.4;
+		}
+		else {
+			tax = (basicRate - PERSONAL_ALLOWANCE) * 0.2;
+			tax += (taxableSalary - (basicRate- PERSONAL_ALLOWANCE)) * 0.4;
+			tax += (taxableSalary - (higherRate - PERSONAL_ALLOWANCE)) * 0.45;
+			tax = tax - 0.4;
+		}
+		return tax;
 	}
 }
