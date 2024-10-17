@@ -17,9 +17,10 @@ public class Day {
 		this.sessions[index].setStartTime(startTime);
 		this.sessions[index].setEndTime(endTime);
 	}
+	
 	@Override
 	public String toString() {
-		return "Day [name=" + name + ", sessions=" + Arrays.toString(sessions) + "]";
+		 // return tostring on labsheet
 	}
 	
 	
