@@ -21,6 +21,18 @@ public class Day {
 	@Override
 	public String toString() {
 		 // return tostring on labsheet
+		String output;
+		for (int x =0;x <sessions.length;x++) {
+			
+		}
+	}
+	
+	public String getName() {
+		return this.name;
+	}
+	
+	public Session getSessions(int index) {
+		return this.sessions[index];
 	}
 	
 	

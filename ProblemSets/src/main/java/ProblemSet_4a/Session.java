@@ -6,8 +6,10 @@ public class Session {
 	private int startTime;
 	private int endTime;
 	
-	public Session() {
-		
+	public Session(String sessionName, int startTime, int endTime) {
+		this.sessionName = sessionName;
+		this.startTime = startTime;
+		this.endTime = endTime;
 	}
 
 	public String getSessionName() {
