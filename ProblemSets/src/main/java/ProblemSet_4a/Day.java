@@ -9,10 +9,14 @@ public class Day {
 	
 	public Day(String name) {
 		this.name = name;
-		this.sessions = new Session[4];
+		this.sessions = new Session[15];
 	}
 
 	public void setSession(int index, String name, int startTime, int endTime) {
+		if (this.sessions[index] == null) {
+			this.sessions[index] = new Session(name,startTime,endTime);
+		}
+		
 		this.sessions[index].setSessionName(name);
 		this.sessions[index].setStartTime(startTime);
 		this.sessions[index].setEndTime(endTime);
@@ -21,7 +25,15 @@ public class Day {
 	@Override
 	public String toString() {
 		 // return tostring on labsheet
-		return this.sessions[0].getSessionName() + ": " + this.sessions[0].getStartTime() + " - " + this.sessions[0].getEndTime() + "\n";
+		String output = "";
+		for(int x = 0; x < 3; x++) {
+			if(sessions[x] != null) {
+				 output = output + this.sessions[x].getSessionName() + ": " + this.sessions[x].getStartTime() + " - " + this.sessions[x].getEndTime() + "\n";
+			}
+			
+		}
+		return output;
+		
 	}
 	
 	public String getName() {
