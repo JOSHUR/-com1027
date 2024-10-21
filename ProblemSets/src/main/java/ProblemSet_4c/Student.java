@@ -12,7 +12,7 @@ public class Student {
 	}
 	
 	public String getStudentDetails() {
-		return this.intial + ". " + this.surname;
+		return this.intial + ". " + this.surname + " " + calculateYearAverage() + "%";
 	}
 	
 	public void setModules(int index, String name, double average) {
@@ -34,6 +34,17 @@ public class Student {
 	
 	public Module getModules(int index) {
 		return modules[index];
+	}
+	
+	public String displayArray() {
+		String output = "";
+		for (int x = 0;x<8;x++) {
+			if (modules[x] != null) {
+				output = output + modules[x].toString();
+			}
+			
+		}
+		return output;
 	}
 	
 }

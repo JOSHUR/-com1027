@@ -26,4 +26,7 @@ public class Module {
 		this.average = average;
 	}
 	
+	public String toString() {
+		return this.getCode() + ": " + this.getAverage();
+	}
 }
