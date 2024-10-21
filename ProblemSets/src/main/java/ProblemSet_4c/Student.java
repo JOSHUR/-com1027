@@ -16,8 +16,14 @@ public class Student {
 	}
 	
 	public void setModules(int index, String name, double average) {
-		modules[index].setCode(name);
-		modules[index].setAverage(average);
+		if (modules[index] == null) {
+			modules[index] = new Module(name, average);
+		}
+		else {
+			modules[index].setCode(name);
+			modules[index].setAverage(average);
+		}
+		
 	}
 	
 	public double calculateYearAverage() {
@@ -40,7 +46,7 @@ public class Student {
 		String output = "";
 		for (int x = 0;x<8;x++) {
 			if (modules[x] != null) {
-				output = output + modules[x].toString();
+				output = output + modules[x].toString() + "\n";
 			}
 			
 		}
