@@ -7,6 +7,8 @@ public class Classroom {
 	
 	public Classroom(String room) {
 		this.room = room;
+		this.maxStudent =  new Student[20];
+		
 	}
 	
 	public String getRoom() {
@@ -39,7 +41,10 @@ public class Classroom {
 		}
 		else {
 			for (int x = 0;x < 20; x++) {
-				output = output + maxStudent[x].getStudentDetails() + "\n";
+				if (maxStudent[x] != null) {
+					output = output + maxStudent[x].getStudentDetails() + "\n";
+				}
+				
 			}
 			return output;
 		}

@@ -11,6 +11,6 @@ public class Student {
 	}
 	
 	public String getStudentDetails() {
-		return this.intial + " " + this.surname;
+		return this.intial + ". " + this.surname;
 	}
 }
