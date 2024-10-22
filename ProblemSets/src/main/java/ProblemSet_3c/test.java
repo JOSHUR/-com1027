@@ -1,7 +1,5 @@
 package ProblemSet_3c;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
 public class test {
 
 	public static void main(String[] args) {
