@@ -9,6 +9,7 @@ public class Student {
 	public Student(char initial, String surname) {
 		this.intial = initial;
 		this.surname = surname;
+		this.modules = new Module[10];
 	}
 	
 	public String getStudentDetails() {
@@ -26,16 +27,18 @@ public class Student {
 		
 	}
 	
-	public double calculateYearAverage() {
+	public int calculateYearAverage() {
 		double total = 0.0;
-		int count = 0;
+		double count = 0.0;
 		for (int x =0;x<8;x++) {
-			if (modules[x] != null) {
-				total = total + modules[x].getAverage();
+			if (this.modules[x] != null) {
+				total = total + this.modules[x].getAverage();
 				count++;
 			}
 		}
-		return total / count;
+		int aver=0;
+		aver=(int)(total / count);
+		return aver;
 	}
 	
 	public Module getModules(int index) {
@@ -50,6 +53,7 @@ public class Student {
 			}
 			
 		}
+		output = output + "Year Average: " + calculateYearAverage() + "%";
 		return output;
 	}
 	
