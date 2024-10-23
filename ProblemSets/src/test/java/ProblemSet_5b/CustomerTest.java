@@ -4,6 +4,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
 
+import ProblemSet_5c.Customer;
+
 /**
  * A simple class used to test the "Customer" class.
  *

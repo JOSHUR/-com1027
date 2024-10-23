@@ -1,5 +1,7 @@
 package ProblemSet_5b;
 
+import ProblemSet_5c.Customer;
+
 public class GasBill {
 	private String accountNumber;
 	private double amount;
