@@ -4,11 +4,16 @@ public class Pizza {
 	private String[] topping;
 	
 	public Pizza() {
-		this.topping = new String[9];
+		this.topping = new String[10];
 	}
 	public void addToppings(String[] toppings) {
 		for (int x =0;x<toppings.length;x++) {
+			if(toppings[x] == null) {
+				topping[x] = null;
+			}
+			else {
 			this.topping[x] = toppings[x];
+			}
 		}
 		}
 	
@@ -16,7 +21,7 @@ public class Pizza {
 		String output = "";
 		for (int x = 0;x < topping.length;x++) {
 			if (topping[x] != null) {
-				if (topping[x+1] == null) {
+				if(topping[x+1] == null && (x > 6)| (x < 4)) {
 					output = output + topping[x];
 				}
 				else {
@@ -28,33 +33,27 @@ public class Pizza {
 	}
 	
 	public double calculateCost() {
-			if (topping[0] == null) {
-				return 0.0;
+			int toppingCount = 0;
+			for (int x= 0; x < topping.length; x++) {
+				if(topping[x] != null) {
+					toppingCount++;
+				}
 			}
-			else if (topping[0] != null && topping[1] == null) {
-				return 9.99;
+			
+			switch(toppingCount) {
+			case 0: return 0.0;
+			case 1: return 9.99;
+			case 2: return 10.99;
+			case 3: return 10.99;
+			case 4: return 11.99;
+			case 5: return 11.99;
+			case 6: return 12.99;
+			case 7: return 13.99;
+			case 8: return 14.99;
+			case 9: return 15.99;
+			default: return 14.99;
 			}
-			else if(topping[3] == null && topping[2] != null) {
-				return 10.99;
-			}
-			else if (topping[4] != null && topping[5] == null) {
-				return 11.99;
-			}
-			else if (topping[5] != null && topping[6] == null) {
-				return 12.99;
-			}
-			else if (topping[6] != null && topping[7] == null) {
-				return 13.99;
-			}
-			else if (topping[7] != null && topping[8] == null) {
-				return 14.99;
-			}
-			else if (topping[8] != null && topping[9] == null) {
-				return 15.99;
-			}
-			else {
-				return 14.99;
-			}
+			
 			
 		
 	}
