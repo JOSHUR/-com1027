@@ -7,7 +7,7 @@ public class Pizza {
 		this.topping = new String[9];
 	}
 	public void addToppings(String[] toppings) {
-		for (int x =0;x<topping.length;x++) {
+		for (int x =0;x<toppings.length;x++) {
 			this.topping[x] = toppings[x];
 		}
 		}
@@ -16,7 +16,12 @@ public class Pizza {
 		String output = "";
 		for (int x = 0;x < topping.length;x++) {
 			if (topping[x] != null) {
+				if (topping[x+1] == null) {
+					output = output + topping[x];
+				}
+				else {
 				output = output + topping[x] + ",";
+				}
 			}
 		}
 		return output;
@@ -24,7 +29,7 @@ public class Pizza {
 	
 	public double calculateCost() {
 			if (topping[0] == null) {
-				return 0.00;
+				return 0.0;
 			}
 			else if (topping[0] != null && topping[1] == null) {
 				return 9.99;
