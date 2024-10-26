@@ -19,7 +19,7 @@ public class Order {
 	public double calculateTotal() {
 		double total = 0.0;
 		for (int x =0; x < pizzas.size(); x++) {
-			total += ((Pizza) pizzas).calculateCost();
+			total += pizzas.get(x).calculateCost();
 		}
 		return total;
 	}
@@ -27,8 +27,8 @@ public class Order {
 	public String printReceipt() {
 	   String output = "";
 	   output = output + "Customer: " + this.customer.toString() + "\n";
-	   output = output + "Number of pizzas: " + this.pizzas.size() + "\n";
-	   output = output + "Total cost: " + calculateTotal() + "\n";
+	   output = output + "Number of Pizzas: " + this.pizzas.size() + "\n";
+	   output = output + "Total Cost: " + calculateTotal();
 	   return output;
 	}
 }
