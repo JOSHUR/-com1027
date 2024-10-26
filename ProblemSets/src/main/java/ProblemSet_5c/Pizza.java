@@ -1,5 +1,7 @@
 package ProblemSet_5c;
 
+
+
 public class Pizza {
 	private String[] topping;
 	
@@ -7,29 +9,13 @@ public class Pizza {
 		this.topping = new String[10];
 	}
 	public void addToppings(String[] toppings) {
-		for (int x =0;x<toppings.length;x++) {
-			if(toppings[x] == null) {
-				topping[x] = null;
-			}
-			else {
-			this.topping[x] = toppings[x];
-			}
-		}
+		this.topping = toppings;
 		}
 	
 	public String printToppings() {
-		String output = "";
-		for (int x = 0;x < topping.length;x++) {
-			if (topping[x] != null) {
-				if(topping[x+1] == null && (x > 6)| (x < 4)) {
-					output = output + topping[x];
-				}
-				else {
-				output = output + topping[x] + ",";
-				}
-			}
-		}
+		String output = String.join(",", topping);
 		return output;
+		
 	}
 	
 	public double calculateCost() {
