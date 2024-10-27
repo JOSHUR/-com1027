@@ -1,21 +1,11 @@
 package ProblemSet_1a;
 
 public class HelloWorld {
-
-	//attributes
-	private String Name;
-	
-	
-	//constructor
+	private String name;
 	public HelloWorld(String string) {
-		Name = string;
-	}
-
-	//display function
+		name = string;
+}
 	public String display() {
-		return Name;
+		return name;
 	}
-	
-	
-	
 }
