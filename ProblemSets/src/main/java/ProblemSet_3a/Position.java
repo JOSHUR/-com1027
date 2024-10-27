@@ -1,7 +1,7 @@
 package ProblemSet_3a;
 
 public class Position {
-private String roleName;
+	private String roleName;
 
 	public Position () {
 		roleName = "";

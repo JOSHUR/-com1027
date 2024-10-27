@@ -27,7 +27,7 @@ public class AnnualSalary {
 		double taxableSalary = salary - PERSONAL_ALLOWANCE;
 
 		if (taxableSalary <= basicRate - PERSONAL_ALLOWANCE) {
-		    tax = taxableSalary * 0.2;
+			tax = taxableSalary * 0.2;
 			return tax;
 		}
 		else if(taxableSalary <= higherRate - PERSONAL_ALLOWANCE) {
