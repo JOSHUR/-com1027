@@ -6,26 +6,26 @@ public class AnnualSalary {
 	private final double basicRate = 50270.0;
 	private final double higherRate = 125140.0;
 	private double tax;
-	
-	//constructor 
+
+	//constructor
 	public AnnualSalary() {
-		
+
 	}
-	
+
 	public void setSalary(double salary) {
 		this.salary = salary;
 	}
-	
+
 	public double getSalary() {
 		return this.salary;
 	}
-	
+
 	public double calculateTax() {
 		if (salary <= PERSONAL_ALLOWANCE) {
 			return 0.0;
 		}
 		double taxableSalary = salary - PERSONAL_ALLOWANCE;
-		
+
 		if (taxableSalary <= basicRate - PERSONAL_ALLOWANCE) {
 		    tax = taxableSalary * 0.2;
 			return tax;

@@ -4,7 +4,7 @@ public class Assessment {
 
 	private String name;
 	private double mark;
-	
+
 	public Assessment(String name, double mark) {
 		this.name = name;
 		this.mark = mark;
@@ -25,5 +25,5 @@ public class Assessment {
 	public void setScore(double score) {
 		this.mark = mark;
 	}
-	
+
 }

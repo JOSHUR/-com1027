@@ -4,7 +4,7 @@ public class Module {
 
 	private String code;
 	private double average;
-	
+
 	public Module(String code, double average) {
 		this.code = code;
 		this.average = average;
@@ -25,7 +25,8 @@ public class Module {
 	public void setAverage(double average) {
 		this.average = average;
 	}
-	
+
+	@Override
 	public String toString() {
 		return this.getCode() + ": " + this.getAverage();
 	}

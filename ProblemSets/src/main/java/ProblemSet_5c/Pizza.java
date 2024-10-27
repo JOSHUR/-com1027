@@ -4,28 +4,28 @@ package ProblemSet_5c;
 
 public class Pizza {
 	private String[] topping;
-	
+
 	public Pizza() {
 		this.topping = new String[10];
 	}
 	public void addToppings(String[] toppings) {
 		this.topping = toppings;
 		}
-	
+
 	public String printToppings() {
 		String output = String.join(",", topping);
 		return output;
-		
+
 	}
-	
+
 	public double calculateCost() {
 			int toppingCount = 0;
-			for (int x= 0; x < topping.length; x++) {
-				if(topping[x] != null) {
+			for (String element : topping) {
+				if(element != null) {
 					toppingCount++;
 				}
 			}
-			
+
 			switch(toppingCount) {
 			case 0: return 0.0;
 			case 1: return 9.99;
@@ -39,8 +39,8 @@ public class Pizza {
 			case 9: return 15.99;
 			default: return 14.99;
 			}
-			
-			
-		
+
+
+
 	}
 }

@@ -3,46 +3,46 @@ package ProblemSet_5a;
 public class RainfallYear {
 	private int year;
 	private double[] rainfallMonths;
-	
+
 	public RainfallYear(int year) {
 		this.year = year;
 		this.rainfallMonths = new double[12];
 	}
-	
+
 	public double calculateMeanRainfall() {
 		double total = 0.0;
-		
-		for (int x = 0; x < rainfallMonths.length;x++) {
-				total += rainfallMonths[x];
+
+		for (double rainfallMonth : rainfallMonths) {
+				total += rainfallMonth;
 		}
 		double out = total / rainfallMonths.length;
 		return out;
 	}
-	
+
 	public double calculateHighestRainfall() {
 		double highest = 0.0;
-		for (int x = 0;x < rainfallMonths.length;x++) {
-			if (rainfallMonths[x] > highest) {
-				highest = rainfallMonths[x];
+		for (double rainfallMonth : rainfallMonths) {
+			if (rainfallMonth > highest) {
+				highest = rainfallMonth;
 			}
 		}
 		return highest;
 	}
-	
+
 	public void setRainfallMonths(int index, double data) {
 		this.rainfallMonths[index] = data;
 	}
-	
+
 	public void enterData(double[] array) {
 		for (int x = 0;x < rainfallMonths.length;x++) {
 			setRainfallMonths(x,array[x]);
 		}
 	}
-	
+
 	public double getRainfallMonth(String month) {
 		switch (month.toLowerCase()) {
 		case "jan":
-			return rainfallMonths[0];	
+			return rainfallMonths[0];
 		case "feb":
 			return rainfallMonths[1];
 		case "mar":
@@ -66,7 +66,7 @@ public class RainfallYear {
 		case "dec":
 			return rainfallMonths[11];
 		case "january":
-			return rainfallMonths[0];	
+			return rainfallMonths[0];
 		case "february":
 			return rainfallMonths[1];
 		case "march":
@@ -91,7 +91,7 @@ public class RainfallYear {
 			return 0.0;
 		}
 	}
-	
+
 	public int getYear() {
 		return this.year;
 	}

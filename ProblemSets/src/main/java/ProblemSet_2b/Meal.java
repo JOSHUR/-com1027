@@ -4,12 +4,12 @@ public class Meal {
 
 	private Food mainCourse;
 	private Food dessert;
-	
+
 	public Meal(Food mainCourse, Food dessert) {
 		this.mainCourse = mainCourse;
 		this.dessert = dessert;
 	}
-	
+
 	public double calculateTotalSugarLevel() {
 		return mainCourse.getAmountOfSugar() + dessert.getAmountOfSugar();
 	}
@@ -18,6 +18,5 @@ public class Meal {
 	public String toString() {
 		return "Meal [mainCourse = " + this.mainCourse.getName() + ", dessert = " + this.dessert.getName() + "]";
 	}
-	
-	
+
 }
