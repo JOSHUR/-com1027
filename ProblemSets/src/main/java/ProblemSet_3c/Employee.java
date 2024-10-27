@@ -54,11 +54,7 @@ public class Employee {
 	}
 
 	private boolean eligibleForBonus() {
-		if (this.annualSalary.getSalary() > 40000.0) {
-			return true;
-		} else {
-			return false;
-		}
+		return this.annualSalary.getSalary() > 40000.0;
 	}
 
 	@Override
