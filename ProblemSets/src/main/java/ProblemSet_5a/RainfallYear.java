@@ -13,7 +13,7 @@ public class RainfallYear {
 		double total = 0.0;
 
 		for (double rainfallMonth : rainfallMonths) {
-				total += rainfallMonth;
+			total += rainfallMonth;
 		}
 		double out = total / rainfallMonths.length;
 		return out;
@@ -34,8 +34,8 @@ public class RainfallYear {
 	}
 
 	public void enterData(double[] array) {
-		for (int x = 0;x < rainfallMonths.length;x++) {
-			setRainfallMonths(x,array[x]);
+		for (int x = 0; x < rainfallMonths.length; x++) {
+			setRainfallMonths(x, array[x]);
 		}
 	}
 

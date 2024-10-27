@@ -25,10 +25,10 @@ public class Order {
 	}
 
 	public String printReceipt() {
-	   String output = "";
-	   output = output + "Customer: " + this.customer.toString() + "\n";
-	   output = output + "Number of Pizzas: " + this.pizzas.size() + "\n";
-	   output = output + "Total Cost: " + calculateTotal();
-	   return output;
+		String output = "";
+		output = output + "Customer: " + this.customer.toString() + "\n";
+		output = output + "Number of Pizzas: " + this.pizzas.size() + "\n";
+		output = output + "Total Cost: " + calculateTotal();
+		return output;
 	}
 }

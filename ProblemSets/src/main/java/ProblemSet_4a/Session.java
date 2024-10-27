@@ -5,7 +5,7 @@ public class Session {
 	private String sessionName;
 	private int startTime;
 	private int endTime;
-	
+
 	public Session(String sessionName, int startTime, int endTime) {
 		this.sessionName = sessionName;
 		this.startTime = startTime;
@@ -35,5 +35,5 @@ public class Session {
 	public void setEndTime(int endTime) {
 		this.endTime = endTime;
 	}
-	
+
 }

@@ -8,7 +8,8 @@ public class Employee {
 	private AnnualSalary annualSalary;
 	private Position companyPosition;
 
-	public Employee(int id, String forename, String surname, AnnualSalary annualSalary, Position companyPosition) {
+	public Employee(int id, String forename, String surname,
+			AnnualSalary annualSalary, Position companyPosition) {
 		this.id = id;
 		this.forename = forename;
 		this.surname = surname;
@@ -44,23 +45,18 @@ public class Employee {
 		return annualSalary.getSalary();
 	}
 
-
-
 	public String getPositionName() {
 		return companyPosition.getRoleName();
 	}
-
-
 
 	public void displayEmployeeName() {
 		System.out.println(this.forename + " " + this.surname);
 	}
 
 	private boolean eligibleForBonus() {
-		if(this.annualSalary.getSalary() > 40000.0) {
+		if (this.annualSalary.getSalary() > 40000.0) {
 			return true;
-		}
-		else {
+		} else {
 			return false;
 		}
 	}
@@ -68,10 +64,16 @@ public class Employee {
 	@Override
 	public String toString() {
 		if (eligibleForBonus()) {
-			return getSurname() + ", " + getForename() + " (" + getId() + "): " + getPositionName() + " at £" + getSalary() + " (£" + annualSalary.calculateTax() + " tax) and is eligible for bonus.";
+			return getSurname() + ", " + getForename() + " (" + getId() + "): "
+					+ getPositionName() + " at £" + getSalary() + " (£"
+					+ annualSalary.calculateTax()
+					+ " tax) and is eligible for bonus.";
 
-		}else {
-			return getSurname() + ", " + getForename() + " (" + getId() + "): " + getPositionName() + " at £" + getSalary() + " (£" + annualSalary.calculateTax() + " tax) and is not eligible for bonus.";
+		} else {
+			return getSurname() + ", " + getForename() + " (" + getId() + "): "
+					+ getPositionName() + " at £" + getSalary() + " (£"
+					+ annualSalary.calculateTax()
+					+ " tax) and is not eligible for bonus.";
 
 		}
 	}

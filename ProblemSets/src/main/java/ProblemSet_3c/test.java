@@ -10,7 +10,8 @@ public class test {
 		Position companyPosition = new Position();
 		companyPosition.setRoleName("Senior Lecturer");
 
-		Employee employee = new Employee(1234, "Stella", "Kazamia", salary, companyPosition);
+		Employee employee = new Employee(1234, "Stella", "Kazamia", salary,
+				companyPosition);
 		// Test the string of of the correct format - this is precise.
 		System.out.println(employee.toString());
 	}

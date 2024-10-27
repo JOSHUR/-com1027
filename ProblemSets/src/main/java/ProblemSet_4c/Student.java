@@ -13,14 +13,14 @@ public class Student {
 	}
 
 	public String getStudentDetails() {
-		return this.intial + ". " + this.surname + " " + calculateYearAverage() + "%";
+		return this.intial + ". " + this.surname + " " + calculateYearAverage()
+				+ "%";
 	}
 
 	public void setModules(int index, String name, double average) {
 		if (modules[index] == null) {
 			modules[index] = new Module(name, average);
-		}
-		else {
+		} else {
 			modules[index].setCode(name);
 			modules[index].setAverage(average);
 		}
@@ -30,14 +30,14 @@ public class Student {
 	public int calculateYearAverage() {
 		double total = 0.0;
 		double count = 0.0;
-		for (int x =0;x<8;x++) {
+		for (int x = 0; x < 8; x++) {
 			if (this.modules[x] != null) {
 				total = total + this.modules[x].getAverage();
 				count++;
 			}
 		}
-		int aver=0;
-		aver=(int)(total / count);
+		int aver = 0;
+		aver = (int) (total / count);
 		return aver;
 	}
 
@@ -47,7 +47,7 @@ public class Student {
 
 	public String displayArray() {
 		String output = "";
-		for (int x = 0;x<8;x++) {
+		for (int x = 0; x < 8; x++) {
 			if (modules[x] != null) {
 				output = output + modules[x].toString() + "\n";
 			}
