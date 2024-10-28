@@ -13,7 +13,7 @@ public class GasBill {
 
 	public boolean checkAccountAccuracy(String accountNumber) {
 		boolean foundMatch = accountNumber
-				.matches("(G)([0-9]{4})(-)([0-9]{4})(-)([0-9]{4})");
+	.matches("(G)([0-9]{4})(-)([0-9]{4})(-)([0-9]{4})");
 		return foundMatch;
 	}
 
@@ -27,13 +27,18 @@ public class GasBill {
 
 	public String displayAccountDetails() {
 		if (checkAccountAccuracy(this.accountNumber)) {
-			return "Gas Bill" + "\n" + " Account Number:" + accountNumber + "\n"
-					+ " Customer:" + customer.toString() + "\n"
-					+ " Amount due:£" + String.format("%.2f", amount);
+			return "Gas Bill" 
+			+ "\n"
+			+ " Account Number:"
+			+ accountNumber + "\n"
+			+ " Customer:" 
+			+ customer.toString() + "\n"
+			+ " Amount due:£" 
+			+ String.format("%.2f", amount);
 		} else {
 			return "Gas Bill" + "\n" + " Account Number:Invalid Account\n"
-					+ " Customer:" + customer.toString() + "\n"
-					+ " Amount due:£" + String.format("%.2f", amount);
+			+ " Customer:" + customer.toString() + "\n"
+			+ " Amount due:£" + String.format("%.2f", amount);
 		}
 	}
 
