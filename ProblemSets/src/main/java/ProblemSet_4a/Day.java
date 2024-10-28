@@ -1,11 +1,11 @@
 package ProblemSet_4a;
 
-import java.util.Arrays;
+
 
 public class Day {
 
 	private String name;
-	private Session sessions[];
+	private Session[] sessions;
 
 	public Day(String name) {
 		this.name = name;
