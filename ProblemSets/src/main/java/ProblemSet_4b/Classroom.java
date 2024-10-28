@@ -36,7 +36,7 @@ public class Classroom {
 		} else {
 			for (int x = 0; x < 20; x++) {
 				if (maxStudent[x] != null) {
-					output = output 
+					output = output
 					+ maxStudent[x].getStudentDetails()
 					+ "\n";
 				}

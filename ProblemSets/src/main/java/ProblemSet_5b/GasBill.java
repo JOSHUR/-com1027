@@ -27,16 +27,17 @@ public class GasBill {
 
 	public String displayAccountDetails() {
 		if (checkAccountAccuracy(this.accountNumber)) {
-			return "Gas Bill" 
+			return "Gas Bill"
 			+ "\n"
 			+ " Account Number:"
 			+ accountNumber + "\n"
-			+ " Customer:" 
+			+ " Customer:"
 			+ customer.toString() + "\n"
-			+ " Amount due:£" 
+			+ " Amount due:£"
 			+ String.format("%.2f", amount);
 		} else {
-			return "Gas Bill" + "\n" + " Account Number:Invalid Account\n"
+			return "Gas Bill"
+			+ "\n" + " Account Number:Invalid Account\n"
 			+ " Customer:" + customer.toString() + "\n"
 			+ " Amount due:£" + String.format("%.2f", amount);
 		}
