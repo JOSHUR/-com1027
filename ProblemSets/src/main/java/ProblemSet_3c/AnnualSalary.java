@@ -18,7 +18,7 @@ public class AnnualSalary {
 
 	public double getSalary() {
 		return this.salary;
-		}
+	}
 
 	public double calculateTax() {
 		if (salary <= pA) {
