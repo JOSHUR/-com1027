@@ -18,7 +18,7 @@ public class Meal {
 	@Override
 	public String toString() {
 		return "Meal [mainCourse = " + this.mainCourse.getName()
-		+ ", dessert = " 
+		+ ", dessert = "
 		+ this.dessert.getName() + "]";
 	}
 

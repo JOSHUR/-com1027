@@ -60,16 +60,20 @@ public class Employee {
 	@Override
 	public String toString() {
 		if (eligibleForBonus()) {
-			return getSurname() + ", " + getForename() + " (" + getId() + "): "
-					+ getPositionName() + " at £" + getSalary() + " (£"
-					+ annualSalary.calculateTax()
-					+ " tax) and is eligible for bonus.";
+			return getSurname() + ", "
+		    + getForename() + " (" + getId() + "): "
+			+ getPositionName() + " at £"
+		    + getSalary() + " (£"
+			+ annualSalary.calculateTax()
+			+ " tax) and is eligible for bonus.";
 
 		} else {
-			return getSurname() + ", " + getForename() + " (" + getId() + "): "
-					+ getPositionName() + " at £" + getSalary() + " (£"
-					+ annualSalary.calculateTax()
-					+ " tax) and is not eligible for bonus.";
+			return getSurname() + ", "
+			+ getForename() + " (" + getId() + "): "
+			+ getPositionName() + " at £"
+			+ getSalary() + " (£"
+			+ annualSalary.calculateTax()
+			+ " tax) and is not eligible for bonus.";
 
 		}
 	}
