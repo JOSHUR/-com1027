@@ -11,12 +11,15 @@ public class Meal {
 	}
 
 	public double calculateTotalSugarLevel() {
-		return mainCourse.getAmountOfSugar() + dessert.getAmountOfSugar();
+		return mainCourse.getAmountOfSugar()
+		+ dessert.getAmountOfSugar();
 	}
 
 	@Override
 	public String toString() {
-		return "Meal [mainCourse = " + this.mainCourse.getName() + ", dessert = " + this.dessert.getName() + "]";
+		return "Meal [mainCourse = " + this.mainCourse.getName()
+		+ ", dessert = " 
+		+ this.dessert.getName() + "]";
 	}
 
 }
