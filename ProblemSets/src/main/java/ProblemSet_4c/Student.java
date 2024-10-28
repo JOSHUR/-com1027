@@ -14,7 +14,7 @@ public class Student {
 
 	public String getStudentDetails() {
 		return this.intial + ". "
-	    + this.surname + " " 
+	    + this.surname + " "
 		+ calculateYearAverage()
 		+ "%";
 	}
@@ -51,13 +51,13 @@ public class Student {
 		String output = "";
 		for (int x = 0; x < 8; x++) {
 			if (modules[x] != null) {
-				output = output 
+				output = output
 				+ modules[x].toString() + "\n";
 			}
 
 		}
-		output = output 
-		+ "Year Average: " 
+		output = output
+		+ "Year Average: "
 		+ calculateYearAverage() + "%";
 		return output;
 	}
