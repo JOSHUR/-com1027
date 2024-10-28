@@ -26,7 +26,7 @@ public class Classroom {
 	public void addStudents(int index, char initial, String surname) {
 		if (maxStudent[index] == null) {
 			maxStudent[index] = new Student(initial, surname);
-		} 
+	}
 	}
 
 	public String getSummary() {
@@ -36,7 +36,9 @@ public class Classroom {
 		} else {
 			for (int x = 0; x < 20; x++) {
 				if (maxStudent[x] != null) {
-					output = output + maxStudent[x].getStudentDetails() + "\n";
+					output = output 
+					+ maxStudent[x].getStudentDetails()
+					+ "\n";
 				}
 
 			}
