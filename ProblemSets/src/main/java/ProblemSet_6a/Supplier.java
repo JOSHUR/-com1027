@@ -18,8 +18,8 @@ public class Supplier {
 			this.phone = phone;
 		} else {
 			throw new
-			IllegalArgumentException
-			("Invalid phone format");
+			IllegalArgumentException(
+			"Invalid phone format");
 		}
 	}
 	public Supplier(String name, String phone) {
