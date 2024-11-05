@@ -5,7 +5,6 @@ public class Ingredient {
 	private IngredientType type;
 	private Supplier supplier;
 	private double rawWeight;
-	
 	public Ingredient(String name,
 			IngredientType type,
 			Supplier supplier,
@@ -15,26 +14,19 @@ public class Ingredient {
 		this.supplier = supplier;
 		this.rawWeight = rawWeight;
 	}
-	
 	public double getCookedWeight() {
 		return this.rawWeight * 0.8;
 	}
-
 	public String getName() {
 		return name;
 	}
-
 	public IngredientType getType() {
 		return type;
 	}
-
 	public String getSupplier() {
 		return supplier.toString();
 	}
-
 	public double getRawWeight() {
 		return rawWeight;
 	}
-	
-	
 }
