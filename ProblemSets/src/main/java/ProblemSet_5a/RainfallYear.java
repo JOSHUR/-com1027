@@ -41,30 +41,6 @@ public class RainfallYear {
 
 	public double getRainfallMonth(String month) {
 		switch (month.toLowerCase()) {
-		case "jan":
-			return rainfallMonths[0];
-		case "feb":
-			return rainfallMonths[1];
-		case "mar":
-			return rainfallMonths[2];
-		case "apr":
-			return rainfallMonths[3];
-		case "may":
-			return rainfallMonths[4];
-		case "jun":
-			return rainfallMonths[5];
-		case "jul":
-			return rainfallMonths[6];
-		case "aug":
-			return rainfallMonths[7];
-		case "sep":
-			return rainfallMonths[8];
-		case "oct":
-			return rainfallMonths[9];
-		case "nov":
-			return rainfallMonths[10];
-		case "dec":
-			return rainfallMonths[11];
 		case "january":
 			return rainfallMonths[0];
 		case "february":
