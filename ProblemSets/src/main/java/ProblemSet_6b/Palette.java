@@ -4,7 +4,6 @@ package ProblemSet_6b;
 public class Palette {
 	private P_COLOUR[] primaryColours;
 	private int count = 0;
-	
 	public Palette() {
 		this.primaryColours = new P_COLOUR[2];
 		count = 0;
