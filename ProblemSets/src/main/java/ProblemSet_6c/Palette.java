@@ -9,7 +9,7 @@ public class Palette {
 		count = 0;
 	}
 	public Palette(P_COLOUR[] colour) {
-		if(colour.length > 3) {
+		if (colour.length > 3) {
 			throw new IllegalArgumentException("void");
 		}
 		this.primaryColours = new P_COLOUR[3];
@@ -18,15 +18,17 @@ public class Palette {
 	}
 	public void addColour(P_COLOUR colour) {
 		if (colour == null) {
-			throw new IllegalArgumentException("Colour cannot be null");
+			throw new
+			IllegalArgumentException("Colour cannot be null");
 		}
 		if (count >= 3) {
-			throw new IllegalArgumentException("Cannot add more than 3 colours");
+			throw new
+			IllegalArgumentException("Cannot add more than 3 colours");
 		}
 		if (containsColour(colour)) {
-			throw new IllegalArgumentException("Colour already in palette");
+			throw new
+			IllegalArgumentException("Colour already in palette");
 		}
-		
 		primaryColours[count] = colour;
 		count++;
 	}
@@ -63,11 +65,14 @@ public class Palette {
 		} else if (count == 0) {
 			return "";
 		} else {
-			if (primaryColours[0].name() == "RED" && primaryColours[1].name() == "YELLOW") {
+			if (primaryColours[0].name() == "RED"
+			&& primaryColours[1].name() == "YELLOW") {
 				return "ORANGE";
-			} else if (primaryColours[0].name() == "BLUE" && primaryColours[1].name() == "YELLOW") {
+			} else if (primaryColours[0].name() == "BLUE"
+			&& primaryColours[1].name() == "YELLOW") {
 				return "GREEN";
-			} else if (primaryColours[0].name() == "BLUE" && primaryColours[1].name() == "RED") {
+			} else if (primaryColours[0].name() == "BLUE"
+			&& primaryColours[1].name() == "RED") {
 				return "PURPLE";
 			} else {
 				return "";
