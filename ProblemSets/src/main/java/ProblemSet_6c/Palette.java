@@ -23,8 +23,8 @@ public class Palette {
 		}
 		if (count >= 3) {
 			throw new
-			IllegalArgumentException
-			("Cannot add more than 3 colours");
+			IllegalArgumentException(
+			"Cannot add more than 3 colours");
 		}
 		if (containsColour(colour)) {
 			throw new
