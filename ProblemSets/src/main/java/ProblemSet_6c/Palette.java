@@ -23,7 +23,8 @@ public class Palette {
 		}
 		if (count >= 3) {
 			throw new
-			IllegalArgumentException("Cannot add more than 3 colours");
+			IllegalArgumentException
+			("Cannot add more than 3 colours");
 		}
 		if (containsColour(colour)) {
 			throw new
@@ -57,11 +58,7 @@ public class Palette {
 		if (count == 3) {
 			return "Black";
 		} else if (count == 1) {
-			for (int x = 0; x < 3; x++) {
-				if (primaryColours[x] != null) {
-					return primaryColours[x].name();
-				} 
-			} return "";
+			return primaryColours[0].name();
 		} else if (count == 0) {
 			return "";
 		} else {
