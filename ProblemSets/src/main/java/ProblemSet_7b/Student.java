@@ -4,7 +4,7 @@ import java.util.ArrayList;
 
 public class Student {
 	private String name;
-	private String urn; 
+	private String urn;
 	private ArrayList<Module> moduleList;
 	public Student(String name, String urn) {
 		boolean nameForm = name
@@ -30,7 +30,7 @@ public class Student {
 				moduleList.add(module);
 		}
 		}
-	}	
+	}
 	private boolean inModuleList(Module module) {
 		if (moduleList.isEmpty()) {
 			return false;
@@ -41,14 +41,13 @@ public class Student {
 			}
 		}
 		return false;
-	}	
+	}
 	public String getName() {
 		return this.name;
 	}
 	public String printModules() {
 		StringBuffer output = new StringBuffer();
 		for (int x = 0; x < moduleList.size(); x++) {
-			
 			if (x < moduleList.size() - 1) {
 				output.append(moduleList
 				.get(x).getName() + ", ");
