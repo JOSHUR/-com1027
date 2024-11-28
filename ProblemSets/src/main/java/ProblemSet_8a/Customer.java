@@ -7,7 +7,8 @@ public class Customer {
 		if (validateInfo(fn)) {
 			this.name = fn;
 		} else {
-			throw new IllegalArgumentException("Invalid first name");
+			throw new IllegalArgumentException(
+			"Invalid first name");
 		}
 		if (validateInfo(sn)) {
 			this.surname = sn;
@@ -23,11 +24,7 @@ public class Customer {
 	}
 	public boolean validateInfo(String name) {
 		boolean form = name.matches("([A-Z][a-z]*)");
-		if (form) {
-			return true;
-		} else {
-			return false;
-		}
+		return form;
 	}
 	public void setSurname(String n) {
 		this.surname = n;
