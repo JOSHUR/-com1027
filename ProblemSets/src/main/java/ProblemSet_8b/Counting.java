@@ -5,11 +5,12 @@ import java.io.FileReader;
 import java.io.IOException;
 
 public class Counting {
-	public Counting() {}
+	public Counting() { }
 	public String readTextFile(String fileName) {
 		int count = 0;
 		StringBuilder output = new StringBuilder("");
-		try (BufferedReader br = new BufferedReader(new FileReader(fileName))) {
+		try (BufferedReader br = new BufferedReader(
+			new FileReader(fileName))) {
 			String line;
 			while ((line = br.readLine()) !=  null) {
 				count++;
