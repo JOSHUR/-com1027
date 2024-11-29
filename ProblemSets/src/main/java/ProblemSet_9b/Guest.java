@@ -54,7 +54,7 @@ public class Guest implements IGuest {
 			return amount * 0.05;
 		} else {
 			return amount;
-		}	
+		}
 	}
 	@Override
 	public double calculateTotalChargeIncVat() {
