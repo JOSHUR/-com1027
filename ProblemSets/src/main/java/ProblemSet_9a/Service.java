@@ -5,21 +5,19 @@ public class Service {
 	private String name;
 	private VATRate rate;
 	public Service(String c, String n, VATRate r) {
-		if (c == null) {
-			throw new NullPointerException("null input");
-		} else {
-			this.code = c;
-		}
+		boolean form = c.matches("([A-Z]{4}[0-9]{5})");
 		if (n == null) {
 			throw new NullPointerException("null input");
 		} else {
 			this.name = n;
 		}
-		if (r == null) {
-			throw new NullPointerException("null input");
+		if (!form) {
+			throw new IllegalArgumentException("incorrect form");
 		} else {
-			this.rate = r;
+			this.code = c;
 		}
+		
+		this.rate = r;
 	}
 	public String getCode() {
 		return code;
