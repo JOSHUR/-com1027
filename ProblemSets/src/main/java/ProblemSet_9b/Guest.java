@@ -2,7 +2,7 @@ package ProblemSet_9b;
 
 import java.util.ArrayList;
 
-public class Guest implements IGuest{
+public class Guest implements IGuest {
 	private String forename;
 	private String surname;
 	private String address;
@@ -52,7 +52,8 @@ public class Guest implements IGuest{
 			return amount * 0.2;
 		} else if (rate == VATRate.LOW) {
 			return amount * 0.05;
-		} else return amount;
+		} else { return amount;
+		}
 	}
 	@Override
 	public double calculateTotalChargeIncVat() {
@@ -61,7 +62,8 @@ public class Guest implements IGuest{
 		for (Charge charge: charges) {
 			if (charge.getService().getRate() == VATRate.STANDARD) {
 				total += (charge.getCharge() * 20) / 100;
-			} else if (charge.getService().getRate() == VATRate.LOW) {
+			} else if (charge.getService()
+				.getRate() == VATRate.LOW) {
 				total += (charge.getCharge() * 5) / 100;
 			} else {
 				total += charge.getCharge();
