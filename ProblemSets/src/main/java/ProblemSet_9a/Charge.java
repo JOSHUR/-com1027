@@ -23,10 +23,11 @@ public class Charge {
 	}
 	public double calculateVAT() {
 		double rate = 0.0;
-		switch(this.service.getRate()) {
+		switch (this.service.getRate()) {
 		case ZERO: rate = 0.0; break;
 		case LOW: rate = 5.0; break;
 		case STANDARD: rate = 20.0; break;
+		default: rate = 0.0;
 		}
 		return rate;
 	}

@@ -16,7 +16,6 @@ public class Service {
 		} else {
 			this.code = c;
 		}
-		
 		this.rate = r;
 	}
 	public String getCode() {
