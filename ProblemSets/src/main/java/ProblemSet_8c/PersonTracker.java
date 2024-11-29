@@ -38,5 +38,4 @@ public class PersonTracker {
 	public String getPeopleList() {
 		return personTracker.toString();
 	}
-	
 }

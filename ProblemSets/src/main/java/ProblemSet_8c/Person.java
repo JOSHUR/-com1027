@@ -10,7 +10,8 @@ public class Person {
 		this.age = age;
 	}
 	public String toString() {
-		return this.forename + " " + this.surname + " (" + this.age + ")";
+		return this.forename + " "
+		+ this.surname + " (" + this.age + ")";
 	}
 	public String getForename() {
 		return forename;
