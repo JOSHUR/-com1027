@@ -46,15 +46,26 @@ public class Guest implements IGuest {
 	}
 	@Override
 	public double calculateVATChargeAtRate(VATRate rate) {
-		// TODO Auto-generated method stub
-		double amount = calculateTotalChargeWithoutVAT();
-		if (rate == VATRate.STANDARD) {
-			return amount * 0.2;
-		} else if (rate == VATRate.LOW) {
-			return amount * 0.05;
-		} else {
-			return amount;
-		}
+		double totalVAT = 0.0;
+
+	    for (Charge charge : charges) {
+	        if (charge.getService().getRate() == rate) {
+	            switch (rate) {
+	                case STANDARD:
+	                    totalVAT += charge.getCharge() * 0.2;
+	                    break;
+	                case LOW:
+	                    totalVAT += charge.getCharge() * 0.05;
+	                    break;
+	                case ZERO:
+	                    totalVAT += 0.0;
+	                    break;
+	            }
+	        }
+	    }
+
+	    // Round to two decimal places
+	    return Math.round(totalVAT * 100.0) / 100.0;
 	}
 	@Override
 	public double calculateTotalChargeIncVat() {
@@ -62,15 +73,13 @@ public class Guest implements IGuest {
 		double total = 0.0;
 		for (Charge charge: charges) {
 			if (charge.getService().getRate() == VATRate.STANDARD) {
-				total += (charge.getCharge() * 20) / 100;
+				total += (charge.getCharge() * 0.2);
 			} else if (charge.getService()
 				.getRate() == VATRate.LOW) {
-				total += (charge.getCharge() * 5) / 100;
-			} else {
-				total += charge.getCharge();
+				total += (charge.getCharge() * 0.05);
 			}
 		}
-		return total;
+		return total + calculateTotalChargeWithoutVAT();
 	}
 	public String toString() {
 		StringBuilder out = new StringBuilder();
