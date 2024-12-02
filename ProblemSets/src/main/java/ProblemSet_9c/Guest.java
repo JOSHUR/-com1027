@@ -60,6 +60,9 @@ public class Guest implements IGuest {
 	                case ZERO:
 	                    totalVAT += 0.0;
 	                    break;
+	                default:
+	                	totalVAT += 0.0;
+	                	break;
 	            }
 	        }
 	    }

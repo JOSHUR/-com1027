@@ -55,7 +55,7 @@ public class Guest implements IGuest {
 			out = (amount * 0.2);
 		} else if (rate == VATRate.LOW) {
 			out = (amount * 0.05);
-		} return out;
+	} return out;
 	}
 	@Override
 	public double calculateTotalChargeIncVat() {
