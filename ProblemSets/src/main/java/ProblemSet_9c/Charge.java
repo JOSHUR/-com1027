@@ -21,6 +21,10 @@ public class Charge {
 	public double getCharge() {
 		return this.charge;
 	}
+	/**
+	 * this method calculate the VAT rate for a service
+	 * @return rate as a double 
+	 */
 	public double calculateVAT() {
 		double rate = 0.0;
 		switch (this.service.getRate()) {
