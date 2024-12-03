@@ -22,8 +22,8 @@ public class Charge {
 		return this.charge;
 	}
 	/**
-	 * this method calculate the VAT rate for a service
-	 * @return rate as a double 
+	 * this method calculate the VAT rate for a service.
+	 * @return rate as a double
 	 */
 	public double calculateVAT() {
 		double rate = 0.0;
